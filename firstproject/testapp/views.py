@@ -5,6 +5,6 @@ from django.http import HttpResponse
 # Create your views here.
 
 def display(request):
-    print("hello views")
+    print("hello views user")
     s='<h1>Welcome to DURGA django classes...purely Nursely level classes</h1>  '
     return HttpResponse(s)
