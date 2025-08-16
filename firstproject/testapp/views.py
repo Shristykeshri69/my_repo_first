@@ -6,5 +6,6 @@ from django.http import HttpResponse
 
 def display(request):
     print("hello views user")
+    print("world")
     s='<h1>Welcome to DURGA django classes...purely Nursely level classes</h1>  '
     return HttpResponse(s)
